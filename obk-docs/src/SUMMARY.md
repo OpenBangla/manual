@@ -9,6 +9,7 @@
     - [Desktop Environment-specific (DE) setup](install-instructions/de-setup/de-setup.md)
         - [GNOME](install-instructions/de-setup/gnome.md)
         - [KDE](install-instructions/de-setup/kde.md)
+        - [Niri and Umbriel](install-instructions/de-setup/niri-umbriel.md)
         - [Cinnamon](install-instructions/de-setup/cinnamon.md)
         - [MATE](install-instructions/de-setup/mate.md)
         - [Deepin](install-instructions/de-setup/deepin.md)
