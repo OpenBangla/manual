@@ -1,3 +1,8 @@
+> [!NOTE]
+> This repository has been archived, the manuals has been migrated to the [new-website](https://github.com/OpenBangla/new-website).
+>
+> Issues or PRs should be filled in the new repo.
+
 # manual
 User manual for OpenBangla Keyboard
 
